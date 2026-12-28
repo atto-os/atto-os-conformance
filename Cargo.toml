@@ -1,0 +1,8 @@
+[package]
+name = "attos-conformance"
+version = "0.1.0"
+edition = "2021"
+description = "AttoOS conformance receipts: PASS/FAIL/UNSUPPORTED/NOT_EXECUTED with admission rules"
+license = "MIT"
+
+[dependencies]
