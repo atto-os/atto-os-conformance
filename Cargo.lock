@@ -6,8 +6,14 @@ version = 4
 name = "attos-conformance"
 version = "0.1.0"
 dependencies = [
+ "attos-spec",
  "attos-volucro",
 ]
+
+[[package]]
+name = "attos-spec"
+version = "0.1.0"
+source = "git+https://github.com/atto-os/atto-os-spec?rev=382950ab2269a0308cc5ac01a099a7e9ea434794#382950ab2269a0308cc5ac01a099a7e9ea434794"
 
 [[package]]
 name = "attos-volucro"
