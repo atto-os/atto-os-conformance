@@ -9,3 +9,4 @@ license = "MIT"
 # Pinned to a commit (not a branch) so the logical-events integration
 # test is reproducible. Bump deliberately when Timeline changes.
 attos-volucro = { git = "https://github.com/atto-os/atto-os-volucro", rev = "711280c39132f880806e7be5cac4e212278edd98" }
+attos-spec = { git = "https://github.com/atto-os/atto-os-spec", rev = "382950ab2269a0308cc5ac01a099a7e9ea434794" }
