@@ -6,3 +6,6 @@ description = "AttoOS conformance receipts: PASS/FAIL/UNSUPPORTED/NOT_EXECUTED w
 license = "MIT"
 
 [dependencies]
+# Pinned to a commit (not a branch) so the logical-events integration
+# test is reproducible. Bump deliberately when Timeline changes.
+attos-volucro = { git = "https://github.com/atto-os/atto-os-volucro", rev = "711280c39132f880806e7be5cac4e212278edd98" }
